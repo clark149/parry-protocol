@@ -1,0 +1,24 @@
+* { box-sizing: border-box; user-select: none; margin: 0; padding: 0; font-family: 'Courier New', monospace; }
+body {
+  background: #07070c;
+  background-image:
+    linear-gradient(45deg, #0d0d18 25%, transparent 25%),
+    linear-gradient(-45deg, #0d0d18 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #0d0d18 75%),
+    linear-gradient(-45deg, transparent 75%, #0d0d18 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+  color: #ff0055; height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; overflow: hidden;
+}
+#hud { width: 900px; display: flex; justify-content: space-between; font-size: 16px; font-weight: bold; margin-bottom: 6px; color: #00f3ff; }
+#bossBarWrap { width: 900px; height: 10px; background: #1a0812; border: 1px solid #ff0055; margin-bottom: 8px; }
+#bossBar { width: 100%; height: 100%; background: #ff0055; transition: width 0.08s; }
+canvas {
+  background: #0b0b14;
+  border: 2px solid #ff0055;
+  box-shadow: 0 0 30px rgba(255, 0, 85, 0.3);
+  cursor: none;
+  image-rendering: pixelated;
+}
+#hint { margin-top: 8px; font-size: 12px; color: #888; }
